@@ -1,0 +1,28 @@
+.animation {
+  transition: 0.3s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+circle:hover {
+  fill: blue;
+  stroke: green;
+}
+rect:hover {
+  fill: green;
+  stroke: red;
+}
+ellipse:hover {
+  fill: brown;
+  stroke: grey;
+}
+
+.rect1 {
+  fill: yellow;
+  stroke: black;
+  :hover {
+    fill: black;
+    stroke: yellow;
+  }
+}
